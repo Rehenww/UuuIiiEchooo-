@@ -1,0 +1,191 @@
+{
+  "modern.click": {
+    "sounds": [
+      {
+        "name": "echoui:modern/click",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "modern.hover": {
+    "sounds": [
+      {
+        "name": "echoui:modern/hover",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "modern.menu_open": {
+    "sounds": [
+      {
+        "name": "echoui:modern/menu_open",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "modern.menu_close": {
+    "sounds": [
+      {
+        "name": "echoui:modern/menu_close",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "modern.slider": {
+    "sounds": [
+      {
+        "name": "echoui:modern/slider",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "modern.toggle": {
+    "sounds": [
+      {
+        "name": "echoui:modern/toggle",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "modern.notification": {
+    "sounds": [
+      {
+        "name": "echoui:modern/notification",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "soft.click": {
+    "sounds": [
+      {
+        "name": "echoui:soft/click",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "soft.hover": {
+    "sounds": [
+      {
+        "name": "echoui:soft/hover",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "soft.menu_open": {
+    "sounds": [
+      {
+        "name": "echoui:soft/menu_open",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "soft.menu_close": {
+    "sounds": [
+      {
+        "name": "echoui:soft/menu_close",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "soft.slider": {
+    "sounds": [
+      {
+        "name": "echoui:soft/slider",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "soft.toggle": {
+    "sounds": [
+      {
+        "name": "echoui:soft/toggle",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "soft.notification": {
+    "sounds": [
+      {
+        "name": "echoui:soft/notification",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "futuristic.click": {
+    "sounds": [
+      {
+        "name": "echoui:futuristic/click",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "futuristic.hover": {
+    "sounds": [
+      {
+        "name": "echoui:futuristic/hover",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "futuristic.menu_open": {
+    "sounds": [
+      {
+        "name": "echoui:futuristic/menu_open",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "futuristic.menu_close": {
+    "sounds": [
+      {
+        "name": "echoui:futuristic/menu_close",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "futuristic.slider": {
+    "sounds": [
+      {
+        "name": "echoui:futuristic/slider",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "futuristic.toggle": {
+    "sounds": [
+      {
+        "name": "echoui:futuristic/toggle",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "futuristic.notification": {
+    "sounds": [
+      {
+        "name": "echoui:futuristic/notification",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  }
+}

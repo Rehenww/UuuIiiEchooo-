@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "echoui",
+  "version": "${version}",
+  "name": "EchoUI",
+  "description": "Sistem suara UI modern dengan antarmuka dark purple: click, hover, buka/tutup menu, slider, toggle, notifikasi, profil suara, dan dashboard.",
+  "authors": ["Rehenww"],
+  "contact": {
+    "homepage": "https://github.com/Rehenww/EchoUI",
+    "sources": "https://github.com/Rehenww/EchoUI",
+    "issues": "https://github.com/Rehenww/EchoUI/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/echoui/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["io.github.rehenww.echoui.EchoUIClient"]
+  },
+  "mixins": ["echoui.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
